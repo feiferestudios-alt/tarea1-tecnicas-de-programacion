@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Mermaid -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2"> tabla de multiplicar </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <button id="btn-generar">generar</button>
+                </td>
+                <td>
+                    <textarea id="txt-respuesta" readonly placeholder="Respuesta"></textarea>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!--DIAGRAMA DE FIBONACCI-->
+
+    <h2>Diagrama de Fibonacci</h2>
+
+    <div class="mermaid">
+    flowchart TD
+    A[Inicio] --> B[num1 = 1, num2 = 1]
+    B --> C[i = 1]
+    C --> D{i <= 5}
+    D -->|Si| E[resultado = num1 + num2]
+    E --> F[Mostrar resultado]
+    F --> G[num1 = num2]
+    G --> H[num2 = resultado]
+    H --> I[i = i + 1]
+    I --> D
+    D -->|No| J[Fin]
+    </div>
+
+    <script>
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+
+
+    <script type="module" src="./app2.js"></script>
+
+</body>
+</html>
